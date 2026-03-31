@@ -23,7 +23,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section className="relative z-20 border-t border-white/10 bg-[#121212] px-6 py-20 md:px-12 md:py-28">
+    <section id="work" className="relative z-20 border-t border-white/10 bg-[#121212] px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 flex flex-col gap-4 md:mb-16 md:flex-row md:items-end md:justify-between">
           <div>

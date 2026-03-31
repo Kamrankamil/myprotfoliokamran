@@ -78,7 +78,7 @@ const certifications = [
 
 export default function ProfileDetails() {
   return (
-    <section className="relative z-20 border-t border-white/10 bg-[#121212] px-6 py-20 md:px-12 md:py-28">
+    <section id="about" className="relative z-20 border-t border-white/10 bg-[#121212] px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl space-y-14 md:space-y-20">
         <div className="grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-start">
           <div>
@@ -117,7 +117,7 @@ export default function ProfileDetails() {
           </div>
         </div>
 
-        <div>
+        <div id="skills">
           <p className="text-sm uppercase tracking-[0.24em] text-cyan-300/90">Technical Skills</p>
           <div className="mt-6 grid gap-5 md:grid-cols-2">
             {skillGroups.map((group) => (
@@ -138,7 +138,7 @@ export default function ProfileDetails() {
           </div>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div id="publications" className="grid gap-5 md:grid-cols-2">
           <article className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur md:p-7">
             <p className="text-sm uppercase tracking-[0.24em] text-violet-300/90">Publications</p>
             <ul className="mt-4 space-y-3 text-sm leading-relaxed text-white/75 md:text-base">
